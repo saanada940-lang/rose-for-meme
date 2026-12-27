@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>بموت فيكي يا ميمي</title>
+  <meta name="claude:search" content="A full-screen animated 3D rose on a black background, built from the sentence I love you in 117 languages. Tap to start: sentences gather into a bud, the rose blooms with soft music, and a dedication appears. Text rose, language of love, greeting card.">
+  <meta property="og:title" content=" ميمي 🌹">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🌹</text></svg>">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;1,500&display=swap">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <canvas id="scene" aria-label="From your nadoshh and for My bestie I love youuu"></canvas>
+
+  <div id="start">
+    <button id="startButton" type="button"></button>
+  </div>
+
+  <div id="message">
+    <p id="quote" dir="ltr"></p>
+    <p id="dedication" dir="rtl"></p>
+  </div>
+
+  <nav id="controls" hidden>
+    <button id="mute" type="button" aria-label="Sound on or off">🔊</button>
+    <button id="replay" type="button" aria-label="Replay">↻</button>
+  </nav>
+
+  <p id="error" hidden></p>
+
+  <!-- Plain scripts (no build step), so the page also works by double-clicking this file. -->
+  <script src="js/config.js"></script>
+  <script src="js/languages.js"></script>
+  <script src="js/shaders.js"></script>
+  <script src="js/gl.js"></script>
+  <script src="js/camera.js"></script>
+  <script src="js/rose.js"></script>
+  <script src="js/renderer.js"></script>
+  <script src="js/audio.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
